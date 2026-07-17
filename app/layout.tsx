@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   creator: "Akshay Parekh",
 
   // ── Canonical URL (change to your domain when deployed) ──
-  metadataBase: new URL("https://your-domain.vercel.app"),
+  metadataBase: new URL("https://voyager-ai-lilac.vercel.app"),
   alternates: { canonical: "/" },
 
   // ── Open Graph (WhatsApp, Facebook previews) ──────────
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Voyager AI — Plan Smarter Journeys with AI",
     description:
       "Generate personalized travel itineraries instantly using Gemini AI.",
-    url: "https://your-domain.vercel.app",
+    url: "https://voyager-ai-lilac.vercel.app",
     siteName: "Voyager AI",
     images: [
       {
